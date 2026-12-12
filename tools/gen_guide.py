@@ -706,6 +706,8 @@ def place_li(p: dict, extra_price=None, dong_href=None, dong_name=None) -> str:
         if p.get("hours_note"):
             h += f' ({esc(p["hours_note"])})'
         out.append(f'<p class="hours">🕒 {h}</p>')
+    elif p.get("hours_note"):
+        out.append(f'<p class="hours">🕒 {esc(str(p["hours_note"]).lstrip(" ·"))}</p>')
     if extra_price:
         out.append(f'<p class="fee">{esc(extra_price)}</p>')
     badges = [b.get("t") for b in (p.get("badges") or []) if isinstance(b, dict) and b.get("t")]
