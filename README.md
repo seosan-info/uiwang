@@ -2,8 +2,8 @@
 
 경기도 의왕시(6개 행정동 · 11개 법정동) 생활정보 한 페이지. 2026-12-12 기준 공개 자료·지도 교차확인.
 
-- 라이브(개통 후): https://seosan-info.github.io/uiwang/
-- 상단 허브: https://seosan-info.github.io/gyeonggi/?me=1
+- 라이브(개통 후): https://today-local.com/uiwang/
+- 상단 허브: https://today-local.com/gyeonggi/?me=1
 
 ## 수록
 
